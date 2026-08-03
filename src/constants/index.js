@@ -17,7 +17,7 @@ const navLinks = [
   },
 ];
 
-const words = [
+export const words = [
   { text: "Ideas", imgPath: "/images/ideas.svg" },
   { text: "Concepts", imgPath: "/images/concepts.svg" },
   { text: "Designs", imgPath: "/images/designs.svg" },
