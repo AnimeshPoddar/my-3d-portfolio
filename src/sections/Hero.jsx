@@ -1,3 +1,4 @@
+import Button from "@/components/Button";
 import { words } from "@/constants";
 import React from "react";
 
@@ -36,6 +37,13 @@ const Hero = () => {
               <h1>into Real Projects</h1>
               <h1>that Deliver Results</h1>
             </div>
+            <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
+              Hi, I'm Animesh, a software developer in India with a passion.
+            </p>
+            <Button
+              className="md:w-80 md:h-16 w-60 h-12"
+              text={"See my work"}
+            />
           </div>
         </header>
         {/* Right : 3d Model */}
