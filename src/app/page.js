@@ -6,6 +6,7 @@ import ShowcaseSection from "@/sections/ShowcaseSection";
 import Image from "next/image";
 import ExperienceSection from "@/sections/ExperienceSection";
 import TechStack from "@/sections/TechStack";
+import Testimonials from "@/sections/Testimonials";
 
 export default function Home() {
   return (
@@ -16,7 +17,8 @@ export default function Home() {
       <LogoSection />
       <FeatureSection />
       <ExperienceSection />
-      <TechStack/>
+      <TechStack />
+      <Testimonials/> 
     </>
   );
 }
