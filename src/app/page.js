@@ -4,6 +4,7 @@ import FeatureSection from "@/sections/FeatureSection";
 import Hero from "@/sections/Hero";
 import ShowcaseSection from "@/sections/ShowcaseSection";
 import Image from "next/image";
+import ExperienceSection from "@/sections/ExperienceSection";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <ShowcaseSection />
       <LogoSection />
       <FeatureSection />
+      <ExperienceSection />
     </>
   );
 }
