@@ -1,6 +1,7 @@
-import TitleHeader from '@/components/TitleHeader'
-import { expCards } from '@/constants'
-import React from 'react'
+import GlowCard from "@/components/GlowCard";
+import TitleHeader from "@/components/TitleHeader";
+import { expCards } from "@/constants";
+import React from "react";
 
 const ExperienceSection = () => {
   return (
@@ -15,9 +16,14 @@ const ExperienceSection = () => {
         />
         <div className="mt-32 relative">
           <div className="relative z-50 xl:space-y-32 space-y-10">
-            {expCards.map(({ imgPath, logoPath, review, title }, index) => (
+            {expCards.map((card, index) => (
               <div className="exp-card-wrapper" key={index}>
-                {title}
+                <div className="xl:w-2/6">
+                        <GlowCard card={card} index={index} />
+                        <div>
+                            <img src={card.imgPath} alt={card.title } />
+                        </div>
+                </div>
               </div>
             ))}
           </div>
@@ -25,6 +31,6 @@ const ExperienceSection = () => {
       </div>
     </section>
   );
-}
+};
 
-export default ExperienceSection
+export default ExperienceSection;
