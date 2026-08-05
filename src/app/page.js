@@ -7,6 +7,7 @@ import Image from "next/image";
 import ExperienceSection from "@/sections/ExperienceSection";
 import TechStack from "@/sections/TechStack";
 import Testimonials from "@/sections/Testimonials";
+import Contact from "@/sections/Contact";
 
 export default function Home() {
   return (
@@ -18,7 +19,8 @@ export default function Home() {
       <FeatureSection />
       <ExperienceSection />
       <TechStack />
-      <Testimonials/> 
+      <Testimonials />
+      <Contact />
     </>
   );
 }
